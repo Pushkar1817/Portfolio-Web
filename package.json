@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "lucide-react": "^0.563.0",
+    "react-tsparticles": "^2.12.2",
+    "sonner": "^2.0.7",
+    "tsparticles": "^3.9.1"
+  }
+}
